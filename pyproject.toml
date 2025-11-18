@@ -1,0 +1,11 @@
+[project]
+name = "project_reconciliation"
+version = "0.0.1"
+description = "Custom Project Reconciliation Tool"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["project_reconciliation"]
