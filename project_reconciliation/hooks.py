@@ -1,0 +1,6 @@
+app_name = "project_reconciliation"
+app_title = "Project Reconciliation"
+app_publisher = "Admin"
+app_description = "Custom Project Reconciliation Tool"
+app_email = "admin@example.com"
+app_license = "MIT"
